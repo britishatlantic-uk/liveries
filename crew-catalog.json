@@ -1,6 +1,13 @@
 {
   "schemaVersion": 1,
   "liveries": {
+    "synaptic-a220-livery-bax-base-2024": {
+      "title": "British Atlantic A220 Base Pack",
+      "aircraft": "A220-300",
+      "version": "",
+      "zip": "",
+      "sha256": ""
+    },
     "synaptic-a220-livery-bax-gbxhm-2024": {
       "title": "Airbus A220-300 G-BXHM (Milo)",
       "aircraft": "A220-300",
@@ -8,6 +15,54 @@
       "version": "0.0.15",
       "zip": "https://github.com/britishatlantic-uk/liveries/releases/download/synaptic/synaptic-a220-livery-bax-gbxhm-2024.zip",
       "sha256": "9d37b9fa90a5eebb2ea81b861c33152dd08b0c026765171a7fad0a1aa0ba05e9"
+    },
+    "synaptic-a220-livery-bax-gbxhn-2024": {
+      "title": "Airbus A220-300 G-BXHN (Niamh)",
+      "aircraft": "A220-300",
+      "registration": "G-BXHN",
+      "version": "",
+      "zip": "",
+      "sha256": ""
+    },
+    "synaptic-a220-livery-bax-gbxho-2024": {
+      "title": "Airbus A220-300 G-BXHO (Oscar)",
+      "aircraft": "A220-300",
+      "registration": "G-BXHO",
+      "version": "",
+      "zip": "",
+      "sha256": ""
+    },
+    "synaptic-a220-livery-bax-gbxhp-2024": {
+      "title": "Airbus A220-300 G-BXHP (Percy)",
+      "aircraft": "A220-300",
+      "registration": "G-BXHP",
+      "version": "",
+      "zip": "",
+      "sha256": ""
+    },
+    "synaptic-a220-livery-bax-gbxhr-2024": {
+      "title": "Airbus A220-300 G-BXHR (Ruby)",
+      "aircraft": "A220-300",
+      "registration": "G-BXHR",
+      "version": "",
+      "zip": "",
+      "sha256": ""
+    },
+    "synaptic-a220-livery-bax-gbxhs-2024": {
+      "title": "Airbus A220-300 G-BXHS (Samuel)",
+      "aircraft": "A220-300",
+      "registration": "G-BXHS",
+      "version": "",
+      "zip": "",
+      "sha256": ""
+    },
+    "synaptic-a220-livery-bax-gbxht-2024": {
+      "title": "Airbus A220-300 G-BXHT (Thomas)",
+      "aircraft": "A220-300",
+      "registration": "G-BXHT",
+      "version": "",
+      "zip": "",
+      "sha256": ""
     }
   },
   "documents": {}
