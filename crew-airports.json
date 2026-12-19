@@ -1,0 +1,10 @@
+[
+  {
+    "icao": "EGLL",
+    "name": "London Heathrow",
+    "terminal": "2A",
+    "gates": ["216", "217", "218R", "218", "218L", "219", "220", "221R", "221L", "223", "224", "225", "226"],
+    "handler": "Dnata",
+    "fuel": "Shell"
+  }
+]
