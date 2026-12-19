@@ -4,9 +4,9 @@
     "synaptic-a220-livery-bax-base-2024": {
       "title": "British Atlantic A220 Base Pack",
       "aircraft": "A220-300",
-      "version": "",
-      "zip": "",
-      "sha256": ""
+      "version": "0.0.15",
+      "zip": "https://github.com/britishatlantic-uk/liveries/releases/download/base_a220/synaptic-a220-livery-bax-base-2024.zip",
+      "sha256": "7bd1e8b12cb18a8df6919b370203ed71f4d606001b0bb443c12cb28617508f71"
     },
     "synaptic-a220-livery-bax-gbxhm-2024": {
       "title": "Airbus A220-300 G-BXHM (Milo)",
