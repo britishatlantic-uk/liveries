@@ -1,5 +1,5 @@
 [
-  { "name": "Brindisi", "region": "Italy" },
+  { "name": "Brindisi", "region": "Italy", "banner": "Brindisi.jpg" },
   { "name": "Catania", "region": "Italy" },
   { "name": "Gibraltar", "region": "Gibraltar" },
   { "name": "Florence", "region": "Italy" },
