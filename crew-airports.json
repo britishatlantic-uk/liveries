@@ -6,5 +6,41 @@
     "gates": ["216", "217", "218R", "218", "218L", "219", "220", "221R", "221L", "223", "224", "225", "226"],
     "handler": "Dnata",
     "fuel": "Shell"
+  },
+  {
+    "icao": "LIBR",
+    "name": "Brindisi",
+    "gates": ["201", "203", "204", "205", "206", "207"],
+    "handler": "Aeroporti di Puglia",
+    "fuel": "N/A"
+  },
+  {
+    "icao": "LICC",
+    "name": "Catania",
+    "gates": ["327", "328", "329", "330", "331", "332"],
+    "handler": "Aviapartner",
+    "fuel": "N/A"
+  },
+  {
+    "icao": "LXGB",
+    "name": "Gibraltar",
+    "gates": ["1", "2", "3", "4", "5"],
+    "handler": "Gibair Handling",
+    "fuel": "GibOil"
+  },
+  {
+    "icao": "LIRQ",
+    "name": "Florence",
+    "gates": ["102", "103", "104", "105", "106"],
+    "handler": "Toscana Aeroporti",
+    "fuel": "N/A"
+  },
+  {
+    "icao": "LPPT",
+    "name": "Lisbon",
+    "terminal": "1",
+    "gates": ["141", "142", "143", "144", "145", "146", "147"],
+    "handler": "Menzies",
+    "fuel": "N/A"
   }
 ]
